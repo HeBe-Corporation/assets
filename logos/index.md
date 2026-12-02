@@ -15,6 +15,7 @@ Visual reference for all hosted brand assets.
 | Gold on Black BG | ![HeBe VN Gold Black BG](hebe/vietnam/hebe_vn_gold_black_bg.png) |
 | Gold Transparent | ![HeBe VN Gold Transparent](hebe/vietnam/hebe_vn_gold_transparent.png) |
 | Gold on White BG | ![HeBe VN Gold White BG](hebe/vietnam/hebe_vn_gold_white_bg.png) |
+| Gold Transparent 200px (mail) | ![HeBe VN Gold Transparent 200](hebe/vietnam/hebe_vn_gold_transparent_200.png) |
 
 ## HeBe Korea
 
@@ -22,7 +23,9 @@ Visual reference for all hosted brand assets.
 
 ## HeBe Cambodia (Khmer Beauty)
 
-*Pending upload*
+| Variant | Preview |
+|---------|---------|
+| Gold Transparent 200px (mail) | ![HeBe Cambodia Gold Transparent 200](hebe/cambodia/hebe_kh_gold_transparent_200.png) |
 
 ---
 
